@@ -1,0 +1,9 @@
+name = "bekenstein-hawking-bound"
+version = "0.1.0"
+defaultTargets = ["BekensteinHawking", "Challenge"]
+
+[[lean_lib]]
+name = "BekensteinHawking"
+
+[[lean_lib]]
+name = "Challenge"
